@@ -1,0 +1,17 @@
+<header class="cabecera{{ if not .IsHome }} con-fondo fija{{ end }}" id="cabecera">
+  <a href="{{ "/" | relLangURL }}" class="cabecera__logo" aria-label="{{ i18n "ir_inicio" }}">
+    {{ with resources.Get "img/logo-blanco.png" }}{{ $l := .Resize "360x webp q85" }}<img src="{{ $l.RelPermalink }}" alt="{{ site.Params.nombre }}" width="180" height="57">{{ end }}
+  </a>
+  <button class="cabecera__menu" aria-label="{{ i18n "menu" }}" aria-expanded="false" aria-controls="navegacion">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="navegacion" class="navegacion">
+    {{ $actual := . }}
+    {{ range site.RegularPages.ByWeight }}
+      <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $actual.RelPermalink }} aria-current="page"{{ end }}{{ if eq .Layout "contacto" }} class="navegacion__cta"{{ end }}>{{ .Title }}</a>
+    {{ end }}
+    <span class="idiomas">
+      {{ range .AllTranslations }}{{ if ne .Language.Lang $.Site.Language.Lang }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.LanguageName }}</a>{{ end }}{{ end }}
+    </span>
+  </nav>
+</header>

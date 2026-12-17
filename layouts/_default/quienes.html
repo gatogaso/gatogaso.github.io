@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ partial "titulo-pagina.html" . }}
+<section class="seccion">
+  <div class="contenedor">
+    <div class="entradilla">{{ .Params.texto | markdownify }}</div>
+    <div class="musicos">
+      {{ range $i, $m := .Params.musicos }}
+      {{ $color := index (slice "amarillo" "naranja" "azul" "verde") (mod $i 4) }}
+      <article class="musico musico--{{ $color }}">
+        <div class="marco duotono duotono--{{ $color }}">
+          {{ with resources.Get (printf "fotos/musicos/%s" $m.foto) }}
+            {{ $img := .Fill "600x760 webp q75 Center" }}
+            <img src="{{ $img.RelPermalink }}" width="600" height="760" alt="{{ $m.nombre }}" loading="lazy">
+          {{ end }}
+        </div>
+        <p class="chips"><span class="chip chip--{{ $color }}">{{ $m.nombre }}</span><span class="chip chip--crema">{{ $m.rol }}</span></p>
+        <p class="musico__texto">{{ $m.texto }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ partial "siguiente.html" . }}
+{{ end }}

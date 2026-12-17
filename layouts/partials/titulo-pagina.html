@@ -1,0 +1,11 @@
+{{/* Cabecera tipo cartel de cada página: foto en duotono + título grande */}}
+<section class="titulo-pagina titulo-pagina--{{ .Params.color }}">
+  {{ with resources.Get (printf "fotos/%s" .Params.foto) }}
+    {{ $f := .Fill "1600x700 webp q70 Smart" }}
+    <div class="titulo-pagina__foto duotono duotono--{{ $.Params.color }}"><img src="{{ $f.RelPermalink }}" alt="" width="1600" height="700"></div>
+  {{ end }}
+  <div class="contenedor">
+    <p class="sello sello--claro">{{ site.Params.nombre }}</p>
+    <h1>{{ .Title }}</h1>
+  </div>
+</section>

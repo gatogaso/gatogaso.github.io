@@ -1,0 +1,21 @@
+{{ define "main" }}
+{{ partial "titulo-pagina.html" . }}
+<section class="seccion seccion--gris">
+  <div class="contenedor">
+    <div class="videos">
+      {{ with index site.Data.videos.youtube 0 }}{{ partial "video-youtube.html" . }}{{ end }}
+      {{ with site.Data.videos.vertical }}
+      <div class="video-vertical">
+        <video controls playsinline preload="none" poster="{{ (printf "video/%s" .portada) | relURL }}">
+          <source src="{{ (printf "video/%s" .archivo) | relURL }}" type="video/mp4">
+        </video>
+      </div>
+      {{ end }}
+    </div>
+    {{ with after 1 site.Data.videos.youtube }}
+    <div class="videos-mas">{{ range . }}{{ partial "video-youtube.html" . }}{{ end }}</div>
+    {{ end }}
+  </div>
+</section>
+{{ partial "siguiente.html" . }}
+{{ end }}

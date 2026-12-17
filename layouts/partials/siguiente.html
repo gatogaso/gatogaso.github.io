@@ -1,0 +1,9 @@
+{{/* Enlace a la siguiente sección, para ir "abriendo" la web página a página */}}
+{{ $paginas := site.RegularPages.ByWeight }}
+{{ $siguiente := false }}{{ $encontrada := false }}
+{{ range $paginas }}{{ if and $encontrada (not $siguiente) }}{{ $siguiente = . }}{{ end }}{{ if eq .RelPermalink $.RelPermalink }}{{ $encontrada = true }}{{ end }}{{ end }}
+{{ if not $siguiente }}{{ $siguiente = index $paginas 0 }}{{ end }}
+<a class="siguiente siguiente--{{ $siguiente.Params.color }}" href="{{ $siguiente.RelPermalink }}">
+  <span>{{ i18n "siguiente" }}</span>
+  <strong>{{ $siguiente.Title }} →</strong>
+</a>

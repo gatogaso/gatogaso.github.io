@@ -1,0 +1,4 @@
+<footer class="pie">
+  {{ with resources.Get "img/emblema-claro.png" }}{{ $e := .Resize "320x webp q85" }}<img src="{{ $e.RelPermalink }}" alt="{{ site.Params.nombre }}" width="160" height="142" loading="lazy">{{ end }}
+  <p class="pie__legal">© {{ now.Year }} {{ site.Params.nombre }}</p>
+</footer>

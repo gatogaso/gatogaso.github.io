@@ -1,0 +1,33 @@
+{{/* Próximos shows: solo aparece si hay fechas futuras en data/conciertos.yaml */}}
+{{ $hoy := now.Format "2006-01-02" }}
+{{ $proximos := slice }}{{ range sort site.Data.conciertos "fecha" }}{{ if ge (time.AsTime .fecha).Unix (time.AsTime $hoy).Unix }}{{ $proximos = $proximos | append . }}{{ end }}{{ end }}
+{{ if or $proximos .proximamente }}
+<section class="gira">
+  <div class="contenedor">
+    <div class="gira__cabecera">
+      <div class="siluetas siluetas--pequenas" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <h2 class="gira__titulo">{{ .titulo }}</h2>
+      <div class="siluetas siluetas--pequenas espejo" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </div>
+    {{ if $proximos }}<ul class="fechas">
+      {{ range $proximos }}
+      <li>
+        <time datetime="{{ (time.AsTime .fecha).Format "2006-01-02" }}">{{ .fecha | time.Format ":date_medium" }}</time>
+        <span class="fechas__sitio">{{ with .lugar }}<span>{{ . }}</span> {{ end }}<span class="fechas__ciudad">{{ .ciudad }}</span></span>
+        <span class="fechas__enlaces">
+          {{ with .instagram }}<a class="fechas__ig" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $.ver_instagram }}</a>{{ end }}
+          {{ with .entradas }}<a class="boton boton--naranja" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $.entradas }}</a>{{ end }}
+        </span>
+      </li>
+      {{ end }}
+    </ul>{{ end }}
+    {{ with .proximamente }}
+    <div class="proximamente">
+      <span class="sello">{{ .etiqueta }}</span>
+      <h3>{{ .titulo }}</h3>
+      <p>{{ .texto }}</p>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

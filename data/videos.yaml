@@ -1,0 +1,14 @@
+# =====================================================================
+#  VÍDEOS
+#  Vídeos de YouTube: pon el código que va después de "v=" en el enlace.
+#  Ej: https://www.youtube.com/watch?v=bGRHagov-Yc  →  bGRHagov-Yc
+#  El primero de la lista sale en grande.
+# =====================================================================
+youtube:
+  - codigo: "bGRHagov-Yc"
+    titulo: "Bulsara – The Queen Experience"
+
+# Vídeo vertical alojado en la propia web (carpeta static/video/)
+vertical:
+  archivo: "promo-vertical.mp4"
+  portada: "promo-vertical.jpg"

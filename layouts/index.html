@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ $p := .Params }}
+{{ $contacto := false }}{{ $videos := false }}
+{{ range site.RegularPages }}{{ if eq .Layout "contacto" }}{{ $contacto = . }}{{ end }}{{ if eq .Layout "videos" }}{{ $videos = . }}{{ end }}{{ end }}
+
+{{/* =================== PORTADA (cartel) =================== */}}
+<section class="portada" id="inicio">
+  <div class="portada__video">
+    <video autoplay muted loop playsinline preload="metadata" poster="{{ "video/portada.jpg" | relURL }}">
+      {{/* En móvil se usa una versión vertical más ligera (static/video/portada-movil.mp4) */}}
+      <source src="{{ "video/portada-movil.mp4" | relURL }}" type="video/mp4" media="(max-width: 700px)">
+      <source src="{{ "video/portada.mp4" | relURL }}" type="video/mp4">
+    </video>
+  </div>
+  <div class="portada__contenido">
+    <p class="sello">{{ $p.portada.sello }}</p>
+    <h1>{{ with resources.Get "img/logo-blanco.png" }}{{ $s := .Resize "600x webp q85" }}{{ $l := .Resize "1200x webp q85" }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 600w, {{ $l.RelPermalink }} 1200w" sizes="(max-width: 700px) 92vw, 900px" alt="{{ site.Params.nombre }}" width="900" height="285">{{ end }}</h1>
+    <p class="portada__frase"><span class="estrella" aria-hidden="true">★</span><span class="portada__frase-texto"><span>{{ $p.portada.frase }}</span>{{ with $p.portada.frase_2 }} <span>{{ . }}</span>{{ end }}</span><span class="estrella" aria-hidden="true">★</span></p>
+  </div>
+  <div class="cifras-portada">
+    {{ range $p.portada.datos }}<div><strong>{{ .numero }}</strong><span>{{ .texto }}</span></div>{{ end }}
+  </div>
+  <div class="portada__botones">
+    {{ with $contacto }}<a class="boton boton--amarillo" href="{{ .RelPermalink }}">{{ $p.portada.boton }}</a>{{ end }}
+    {{ with $videos }}<a class="boton boton--borde" href="{{ .RelPermalink }}">{{ $p.portada.boton_video }}</a>{{ end }}
+  </div>
+</section>
+
+
+{{/* =================== RESUMEN: una tarjeta-cartel por sección =================== */}}
+<section class="seccion indice">
+  <div class="contenedor">
+    <p class="indice__intro">{{ $p.intro }}</p>
+    {{ with $p.intro_sub }}<p class="indice__sub">{{ . }}</p>{{ end }}
+    <div class="tarjetas">
+      {{ range $i, $pag := site.RegularPages.ByWeight }}
+      <a class="tarjeta tarjeta--{{ $pag.Params.color }}" href="{{ $pag.RelPermalink }}">
+        <div class="tarjeta__foto duotono duotono--{{ $pag.Params.color }}">
+          {{ with resources.Get (printf "fotos/%s" $pag.Params.foto) }}{{ $f := .Fill "700x520 webp q70 Smart" }}<img src="{{ $f.RelPermalink }}" alt="" width="700" height="520" loading="lazy">{{ end }}
+        </div>
+        <div class="tarjeta__texto">
+          <h2>{{ $pag.Title }}</h2>
+          <p>{{ $pag.Params.resumen }}</p>
+          <span class="tarjeta__mas">{{ $p.ver_mas }} →</span>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{ partial "fechas.html" $p.fechas }}
+{{ end }}

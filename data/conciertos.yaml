@@ -1,0 +1,56 @@
+# =====================================================================
+#  PRÓXIMOS CONCIERTOS
+#  Para añadir un concierto, copia un bloque (desde "- fecha" hasta
+#  "instagram") y cambia los datos. La fecha SIEMPRE en formato AAAA-MM-DD.
+#  Los conciertos ya pasados se ocultan solos.
+#  "entradas" e "instagram" son opcionales: si no hay enlace, déjalo vacío: ""
+#  (Copia los enlaces sin la parte de "?utm_..." del final)
+# =====================================================================
+
+- fecha: "2027-01-09"
+  ciudad: "Barcelona"
+  lugar: "Sala Salamandra"
+  entradas: "https://entradas.tributosbarcelona.com/tributosbarcelonaentradas/events/61343"
+  instagram: "https://www.instagram.com/p/DgfANM7xmV2/"
+
+- fecha: "2027-01-22"
+  ciudad: "Pamplona"
+  lugar: "Sala Zentral"
+  entradas: "https://entradas.zentralpamplona.com/web/?menu=1162&pagina=entradas&item=63803&siteID=zentral"
+  instagram: ""
+
+- fecha: "2027-01-23"
+  ciudad: "Molins de Rei"
+  lugar: "Foment Cultural i Artístic"
+  entradas: "https://www.entrapolis.com/entradas/bulsara-tribut-a-queen-foment-cultural-i-artistic-ca/132249"
+  instagram: ""
+
+- fecha: "2027-01-30"
+  ciudad: "Málaga"
+  lugar: ""
+  entradas: ""
+  instagram: ""
+
+- fecha: "2027-03-06"
+  ciudad: "Solsona"
+  lugar: ""
+  entradas: ""
+  instagram: ""
+
+- fecha: "2027-03-12"
+  ciudad: "Terrassa"
+  lugar: "Sala Backstage (Ball Vallès)"
+  entradas: "https://entradas.baila.fm/baila/select/2955567"
+  instagram: ""
+
+- fecha: "2027-05-14"
+  ciudad: "Guissona"
+  lugar: "Teatre Municipal Ateneu"
+  entradas: "https://www.ticketic.org/es/entradas/bulsara-the-queen-experience"
+  instagram: ""
+
+- fecha: "2027-06-04"
+  ciudad: "Barcelona"
+  lugar: "Sala Razzmatazz"
+  entradas: "https://www.salarazzmatazz.com/agenda/04-06-2027-queen-bulsara/"
+  instagram: ""

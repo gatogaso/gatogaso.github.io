@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ partial "titulo-pagina.html" . }}
+<section class="seccion">
+  <div class="contenedor">
+    <div class="galeria">
+      {{ range (resources.Match "fotos/galeria/*") }}
+        {{ $peq := .Fill "400x400 webp q70 Smart" }}{{ $mini := .Fill "700x700 webp q70 Smart" }}
+        {{ $grande := .Resize "1800x webp q78" }}
+        <a href="{{ $grande.RelPermalink }}" class="galeria__foto">
+          <img src="{{ $mini.RelPermalink }}" srcset="{{ $peq.RelPermalink }} 400w, {{ $mini.RelPermalink }} 700w" sizes="(max-width: 700px) 50vw, 25vw" width="700" height="700" alt="{{ i18n "alt_directo" }}" loading="lazy">
+        </a>
+      {{ end }}
+    </div>
+    {{ with resources.Get "fotos/collage/despues-del-show.jpg" }}
+      {{ $cp := .Resize "800x webp q75" }}{{ $c := .Resize "1400x webp q78" }}{{ $cg := .Resize "2000x webp q80" }}
+      <figure class="collage">
+        {{ with $.Params.collage_titulo }}<h2 class="collage__titulo">{{ . }}</h2>{{ end }}
+        <a href="{{ $cg.RelPermalink }}" class="collage__foto galeria__foto"><img src="{{ $c.RelPermalink }}" srcset="{{ $cp.RelPermalink }} 800w, {{ $c.RelPermalink }} 1400w" sizes="(max-width: 900px) 100vw, 1200px" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ $.Params.collage_titulo | default (i18n "alt_publico") }}" loading="lazy"></a>
+        {{ with $.Params.collage_texto }}<figcaption>{{ . }}</figcaption>{{ end }}
+      </figure>
+    {{ end }}
+  </div>
+</section>
+<div class="visor" hidden><button class="visor__cerrar" aria-label="{{ i18n "cerrar" }}">×</button><img alt=""></div>
+{{ partial "siguiente.html" . }}
+{{ end }}

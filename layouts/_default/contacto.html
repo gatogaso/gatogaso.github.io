@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{ $p := .Params }}
+{{ $publico := resources.Get "fotos/portada/publico.jpg" }}
+<section class="seccion contacto contacto--pagina" style="--fondo:url('{{ ($publico.Resize "1600x webp q65").RelPermalink }}')">
+  <div class="contenedor contacto__rejilla">
+    <div>
+      <h1>{{ .Title }}</h1>
+      <p class="contacto__texto">{{ $p.texto }}</p>
+      <ul class="contacto__datos">
+        <li><span class="chip chip--amarillo">{{ $p.movil }}</span>
+          {{ range site.Params.telefonos }}<a class="chip chip--borde" href="https://wa.me/{{ replaceRE "[^0-9]" "" .telefono }}" target="_blank" rel="noopener noreferrer">{{ .nombre }} {{ .telefono }}</a>{{ end }}</li>
+        <li><span class="chip chip--verde">{{ i18n "etiqueta_email" }}</span><a class="chip chip--borde" href="mailto:{{ site.Params.email }}?subject={{ i18n "asunto_email" }}">{{ site.Params.email }}</a></li>
+        <li><span class="chip chip--naranja">Instagram</span><a class="chip chip--borde" href="{{ site.Params.instagram }}" target="_blank" rel="noopener noreferrer">{{ site.Params.usuario }}</a></li>
+        <li><span class="chip chip--azul">YouTube</span><a class="chip chip--borde" href="{{ site.Params.youtube }}" target="_blank" rel="noopener noreferrer">{{ site.Params.usuario }}</a></li>
+      </ul>
+    </div>
+    <div class="siluetas" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </div>
+</section>
+{{ end }}

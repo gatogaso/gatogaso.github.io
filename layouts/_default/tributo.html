@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{ $p := .Params }}
+{{ partial "titulo-pagina.html" . }}
+<section class="seccion seccion--naranja">
+  <div class="contenedor tributo">
+    <h2 class="tributo__titulo">{{ $p.titulo_grande }}</h2>
+    <div class="tributo__texto">{{ $p.texto | markdownify }}</div>
+    <ol class="puntos">
+      {{ range $p.puntos }}<li><h3>{{ .titulo }}</h3><p>{{ .texto }}</p></li>{{ end }}
+    </ol>
+  </div>
+</section>
+<section class="recorte">
+  <img src="{{ "img/banda-recorte-naranja.webp" | relURL }}" alt="{{ i18n "alt_directo" }}" width="1200" height="606" loading="lazy">
+  <div class="contenedor escenarios">
+    <h3>{{ $p.escenarios_titulo }}</h3>
+    <ul>{{ range site.Data.escenarios }}<li>{{ . }}</li>{{ end }}</ul>
+  </div>
+</section>
+<section class="seccion seccion--papel">
+  <div class="contenedor">
+    <h2 class="titulo-franja franja--verde">{{ $p.publico_titulo }}</h2>
+    <ul class="comentarios">
+      {{ range $p.publico }}<li><blockquote>“{{ . }}”</blockquote><span>{{ i18n "fuente_comentario" }}</span></li>{{ end }}
+    </ul>
+  </div>
+</section>
+{{ partial "siguiente.html" . }}
+{{ end }}

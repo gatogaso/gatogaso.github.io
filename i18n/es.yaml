@@ -1,0 +1,11 @@
+# Textos fijos de la interfaz (botones, etiquetas, textos para lectores de pantalla) en ESPAÑOL.
+# Cambia solo lo que va entre comillas. El inglés está en en.yaml.
+siguiente: "Siguiente"
+menu: "Menú"
+ir_inicio: "Bulsara – inicio"
+cerrar: "Cerrar"
+alt_directo: "Bulsara en directo"
+alt_publico: "Bulsara con el público"
+asunto_email: "Contratación Bulsara"
+etiqueta_email: "Mail"
+fuente_comentario: "Instagram"

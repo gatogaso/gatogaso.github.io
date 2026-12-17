@@ -1,40 +1,50 @@
-baseURL = 'https://example.org/'
-languageCode = 'es'
-title = 'Bulsara'
-theme = 'Bulsara-theme'
+# =====================================================================
+#  CONFIGURACIÓN GENERAL DE LA WEB DE BULSARA
+#  Aquí están los datos de contacto y redes. Cambia el texto entre
+#  comillas y guarda. No toques las palabras de la izquierda del "=".
+# =====================================================================
 
-[menu]
-  [[menu.main]]
-    identifier = "home"
-    name = "Inicio"
-    url = "/"
-    weight = 1
-
-  [[menu.main]]
-    identifier = "about"
-    name = "Sobre Nosotros"
-    url = "/about-us/"
-    weight = 2
-
-  [[menu.main]]
-    identifier = "blog"
-    name = "Blog"
-    url = "/blog/"
-    weight = 3
-
-  [[menu.main]]
-    identifier = "photos"
-    name = "Fotos"
-    url = "/photo-album/"
-    weight = 4
-
-  [[menu.main]]
-    identifier = "contact"
-    name = "Contacto"
-    url = "/contact-us/"
-    weight = 5
+baseURL = "https://www.bulsaratributo.com/"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
-contactUsText = "Contáctanos"
-facebookLink = "https://www.facebook.com/bulsaratributoaqueen"
-instagramLink = "https://www.instagram.com/bulsaratributo/"
+  # NO pongas aquí contraseñas, claves ni enlaces privados: este archivo es público.
+  email      = "bulsara.tributo@gmail.com"
+  instagram  = "https://www.instagram.com/bulsaratributo/"
+  youtube    = "https://www.youtube.com/@bulsaratributo"
+  facebook   = "https://www.facebook.com/bulsaratributoaqueen"
+  # Nombre de la banda (se usa en títulos, pie y textos alternativos)
+  nombre     = "Bulsara – The Queen Experience"
+  # Usuario de redes que se muestra en Contacto
+  usuario    = "@bulsaratributo"
+
+  [[params.telefonos]]
+    nombre   = "Gastón"
+    telefono = "+34 674 521 665"
+  [[params.telefonos]]
+    nombre   = "Agustín"
+    telefono = "+34 634 630 682"
+
+[languages]
+  [languages.es]
+    languageName = "ES"
+    weight = 1
+    title = "Bulsara · The Queen Experience · Tributo a Queen"
+    [languages.es.params]
+      description = "Bulsara – The Queen Experience. Tributo a Queen desde Barcelona: voz en tonalidades originales, piano en directo y la estética de los grandes conciertos. Contratación para teatros, salas, festivales y eventos."
+  [languages.en]
+    languageName = "EN"
+    weight = 2
+    title = "Bulsara · The Queen Experience · Queen Tribute"
+    [languages.en.params]
+      description = "Bulsara – The Queen Experience. Queen tribute show from Barcelona: original keys, live piano and the look of the legendary concerts. Booking for theatres, venues, festivals and private events."
+
+[imaging]
+  quality = 80
+  resampleFilter = "Lanczos"
+
+[markup.goldmark.renderer]
+  unsafe = true
