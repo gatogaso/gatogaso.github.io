@@ -14,7 +14,7 @@
   </div>
   <div class="portada__contenido">
     <p class="sello">{{ $p.portada.sello }}</p>
-    <h1>{{ with resources.Get "img/logo-blanco.png" }}{{ $s := .Resize "600x webp q85" }}{{ $l := .Resize "1200x webp q85" }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 600w, {{ $l.RelPermalink }} 1200w" sizes="(max-width: 700px) 92vw, 900px" alt="{{ site.Params.nombre }}" width="900" height="285">{{ end }}</h1>
+    <h1>{{ with resources.Get "img/logo-blanco.png" }}{{ $s := .Resize "600x webp q85" }}{{ $l := .Resize "1200x webp q85" }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 600w, {{ $l.RelPermalink }} 1200w" sizes="(max-width: 700px) 92vw, 900px" alt="{{ site.Title }}" width="900" height="285">{{ end }}</h1>
     <p class="portada__frase"><span class="estrella" aria-hidden="true">★</span><span class="portada__frase-texto"><span>{{ $p.portada.frase }}</span>{{ with $p.portada.frase_2 }} <span>{{ . }}</span>{{ end }}</span><span class="estrella" aria-hidden="true">★</span></p>
   </div>
   <div class="cifras-portada">
@@ -30,7 +30,7 @@
 {{/* =================== RESUMEN: una tarjeta-cartel por sección =================== */}}
 <section class="seccion indice">
   <div class="contenedor">
-    <p class="indice__intro">{{ $p.intro }}</p>
+    <h2 class="indice__intro">{{ $p.intro }}</h2>
     {{ with $p.intro_sub }}<p class="indice__sub">{{ . }}</p>{{ end }}
     <div class="tarjetas">
       {{ range $i, $pag := site.RegularPages.ByWeight }}

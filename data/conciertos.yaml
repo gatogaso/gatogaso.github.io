@@ -5,6 +5,7 @@
 #  Los conciertos ya pasados se ocultan solos.
 #  "entradas" e "instagram" son opcionales: si no hay enlace, déjalo vacío: ""
 #  (Copia los enlaces sin la parte de "?utm_..." del final)
+#  "pais" es opcional: código de 2 letras (ES, PT, FR, AR…). Si no se pone, se entiende España.
 # =====================================================================
 
 - fecha: "2027-01-09"
