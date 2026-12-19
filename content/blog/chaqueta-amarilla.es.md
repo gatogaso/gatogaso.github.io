@@ -1,7 +1,7 @@
 ---
 title: "La chaqueta amarilla del Magic Tour"
 date: 2023-03-15
-weight: 2
+weight: 4
 aliases: ["/blog/post-4/"]   # dirección de la web antigua
 resumen: "La historia de la prenda más recordada de la gira de 1986: quién la diseñó, cómo se llevaba y qué fue de ella."
 seo_titulo: "La chaqueta amarilla del Magic Tour de 1986 · Blog de Bulsara"

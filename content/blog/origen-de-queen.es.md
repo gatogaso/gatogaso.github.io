@@ -1,7 +1,7 @@
 ---
 title: "El origen de Queen"
 date: 2023-02-15
-weight: 4
+weight: 6
 aliases: ["/blog/post-2/"]   # dirección de la web antigua
 resumen: "De una nota en el tablón de una universidad a la primera actuación como Queen: cómo se juntaron Brian, Roger, Freddie y John."
 seo_titulo: "El origen de Queen: de Smile al primer disco · Blog de Bulsara"

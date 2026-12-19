@@ -2,7 +2,7 @@
 title: "How Queen began"
 slug: "how-queen-began"
 date: 2023-02-15
-weight: 4
+weight: 6
 resumen: "From a note on a university noticeboard to the first gig as Queen: how Brian, Roger, Freddie and John came together."
 seo_titulo: "How Queen began: from Smile to the first album · Bulsara blog"
 seo_descripcion: "How Queen was born: from the student band Smile to meeting Freddie, the arrival of John Deacon and the first album on EMI in 1973."

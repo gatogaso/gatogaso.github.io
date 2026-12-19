@@ -6,7 +6,7 @@ layout: contacto
 weight: 6
 resumen: "Booking for theatres, venues, festivals and events."
 # Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
-seo_titulo: "Book a Queen tribute band · Contact · Bulsara"
+seo_titulo: "Book a Queen tribute band in Spain and Europe · Bulsara"
 seo_descripcion: "Book Bulsara, Queen tribute, for theatres, venues, festivals and private or corporate events. 1h30 to 2h show. Ask for our press kit and availability."
 color: crema
 foto: "portada/publico.jpg"

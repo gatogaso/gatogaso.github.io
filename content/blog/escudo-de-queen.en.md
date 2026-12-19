@@ -2,7 +2,7 @@
 title: "The Queen crest"
 slug: "queen-crest"
 date: 2023-03-15
-weight: 3
+weight: 5
 resumen: "The emblem Freddie Mercury designed in 1971: the four members' star signs, the phoenix and its two versions."
 seo_titulo: "The Queen crest and its meaning · Bulsara blog"
 seo_descripcion: "What the Queen crest designed by Freddie Mercury means: the crab, the lions, the fairies and the phoenix, and how it changed between 1973 and 1975."

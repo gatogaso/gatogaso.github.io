@@ -2,7 +2,7 @@
 title: "The Red Special"
 slug: "red-special"
 date: 2023-03-15
-weight: 1
+weight: 3
 resumen: "The guitar Brian May built with his father from an old fireplace, and which gave Queen its unmistakable sound."
 seo_titulo: "The Red Special, Brian May's guitar · Bulsara blog"
 seo_descripcion: "How Brian May and his father built the Red Special from fireplace wood, mother-of-pearl buttons and motorbike springs: the guitar that defined Queen's sound."

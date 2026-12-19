@@ -1,7 +1,7 @@
 ---
 title: "El escudo de Queen"
 date: 2023-03-15
-weight: 3
+weight: 5
 aliases: ["/blog/post-3/"]   # dirección de la web antigua
 resumen: "El emblema que Freddie Mercury diseñó en 1971: los signos del zodíaco de los cuatro miembros, el ave fénix y sus dos versiones."
 seo_titulo: "El escudo de Queen y su significado · Blog de Bulsara"

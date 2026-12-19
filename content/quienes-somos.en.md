@@ -6,7 +6,7 @@ layout: quienes
 weight: 1
 resumen: "Four musicians, one obsession: to sound and look like Queen."
 # Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
-seo_titulo: "About us · Bulsara, Queen tribute band from Barcelona"
+seo_titulo: "About us · Bulsara, Queen tribute band from Spain"
 seo_descripcion: "Meet Bulsara – The Queen Experience: four musicians with over 6 years on stage and hundreds of shows across Spain, recreating Queen live."
 color: azul
 foto: "musicos/3-bajo.jpg"

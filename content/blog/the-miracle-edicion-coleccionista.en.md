@@ -2,7 +2,7 @@
 title: "The Miracle, collector's edition"
 slug: "the-miracle-collectors-edition"
 date: 2023-01-15
-weight: 5
+weight: 7
 resumen: "A look at the deluxe box set of The Miracle released in 2022, with the unreleased Face It Alone and hours of studio material."
 seo_titulo: "The Miracle collector's edition (2022): what's inside · Bulsara blog"
 seo_descripcion: "What's in Queen's The Miracle collector's edition box set (2022): the unreleased Face It Alone, studio sessions, alternative takes, videos and interviews."

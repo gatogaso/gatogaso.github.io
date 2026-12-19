@@ -1,7 +1,7 @@
 ---
 title: "The Miracle, edición coleccionista"
 date: 2023-01-15
-weight: 5
+weight: 7
 aliases: ["/blog/post-1/"]   # dirección de la web antigua
 resumen: "Repasamos la caja de lujo de The Miracle que salió en 2022, con el inédito Face It Alone y horas de material de estudio."
 seo_titulo: "The Miracle, edición coleccionista (2022): qué incluye · Blog de Bulsara"

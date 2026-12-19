@@ -1,7 +1,7 @@
 ---
 title: "La Red Special"
 date: 2023-03-15
-weight: 1
+weight: 3
 aliases: ["/blog/post-5/"]   # dirección de la web antigua
 resumen: "La guitarra que Brian May construyó con su padre a partir de una vieja chimenea y que dio a Queen su sonido inconfundible."
 seo_titulo: "La Red Special, la guitarra de Brian May · Blog de Bulsara"

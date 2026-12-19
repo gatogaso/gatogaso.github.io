@@ -2,7 +2,7 @@
 title: "The yellow Magic Tour jacket"
 slug: "yellow-jacket-magic-tour"
 date: 2023-03-15
-weight: 2
+weight: 4
 resumen: "The story of the most memorable outfit of the 1986 tour: who designed it, how it was worn and what became of it."
 seo_titulo: "The yellow jacket of the 1986 Magic Tour · Bulsara blog"
 seo_descripcion: "Queen's yellow Magic Tour jacket (1986): designed by Diana Moseley, inspired by Spanish opera costumes and auctioned at Bonhams in 2004."
