@@ -4,6 +4,9 @@ title: "Más que un tributo"
 layout: tributo
 weight: 2
 resumen: "Tonalidades originales, piano en directo y vestuario de época."
+# Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
+seo_titulo: "Tributo a Queen en tonalidades originales y piano en directo · Bulsara"
+seo_descripcion: "Bulsara toca a Queen en sus tonalidades originales, con piano en directo, réplica de la guitarra Red Special y vestuario del Magic Tour, Live Aid y Hot Space."
 color: naranja
 foto: "galeria/24-alianza-dsc04964.jpg"
 titulo_grande: "Mucho más que un tributo"

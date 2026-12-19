@@ -6,6 +6,9 @@ aliases: ["/about-us/"]   # redirige la dirección de la web antigua
 weight: 1
 # Lo que sale en la tarjeta de la portada:
 resumen: "Cuatro músicos y una misma obsesión: que suene y se vea como Queen."
+# Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
+seo_titulo: "Quiénes somos · Bulsara, tributo a Queen de España"
+seo_descripcion: "Conoce a Bulsara – The Queen Experience: cuatro músicos con más de 6 años de trayectoria y cientos de actuaciones por toda España recreando a Queen en directo."
 color: azul
 foto: "musicos/3-bajo.jpg"
 texto: |

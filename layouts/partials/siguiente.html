@@ -1,5 +1,5 @@
 {{/* Enlace a la siguiente sección, para ir "abriendo" la web página a página */}}
-{{ $paginas := site.RegularPages.ByWeight }}
+{{ $paginas := partial "paginas.html" . }}
 {{ $siguiente := false }}{{ $encontrada := false }}
 {{ range $paginas }}{{ if and $encontrada (not $siguiente) }}{{ $siguiente = . }}{{ end }}{{ if eq .RelPermalink $.RelPermalink }}{{ $encontrada = true }}{{ end }}{{ end }}
 {{ if not $siguiente }}{{ $siguiente = index $paginas 0 }}{{ end }}

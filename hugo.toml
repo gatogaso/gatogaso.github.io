@@ -32,15 +32,15 @@ disableKinds = ["taxonomy", "term", "RSS"]
   [languages.es]
     languageName = "ES"
     weight = 1
-    title = "Bulsara · The Queen Experience · Tributo a Queen"
+    title = "Bulsara · Tributo a Queen en España · The Queen Experience"
     [languages.es.params]
-      description = "Bulsara – The Queen Experience. Tributo a Queen desde Barcelona: voz en tonalidades originales, piano en directo y la estética de los grandes conciertos. Contratación para teatros, salas, festivales y eventos."
+      description = "Bulsara – The Queen Experience. Tributo a Queen desde Barcelona para toda España y Europa: voz en tonalidades originales, piano en directo y la estética de los grandes conciertos. Contratación para teatros, salas, festivales y eventos."
   [languages.en]
     languageName = "EN"
     weight = 2
-    title = "Bulsara · The Queen Experience · Queen Tribute"
+    title = "Bulsara · Queen Tribute Band from Spain · The Queen Experience"
     [languages.en.params]
-      description = "Bulsara – The Queen Experience. Queen tribute show from Barcelona: original keys, live piano and the look of the legendary concerts. Booking for theatres, venues, festivals and private events."
+      description = "Bulsara – The Queen Experience. Queen tribute show from Barcelona, available across Spain and Europe: original keys, live piano and the look of the legendary concerts. Booking for theatres, venues, festivals and events."
 
 [imaging]
   quality = 80

@@ -92,6 +92,8 @@ static/                   fonts/, img/ (favicon, og.jpg, silueta, texturas), vid
   - Si se renombra una foto usada en `foto:` del front matter, actualizar esa referencia.
 - **Nuevo vídeo de YouTube:** añadir `codigo` (11 caracteres) en `data/videos.yaml`.
 - **Nueva sección:** copiar un `content/<x>.es.md` y su `.en.md`, y ajustar `title`, `slug` (EN), `weight`, `color` y `foto`. Si necesita otra maquetación, crear un layout nuevo.
+- **Nuevo artículo del blog:** copiar un archivo de `content/blog/` (`.es.md` y `.en.md`, con `slug` en inglés) y ajustar `title`, `weight` (orden), `resumen`, `seo_titulo`, `seo_descripcion`, `color` y `foto` (una foto propia de `assets/fotos/`, nunca fotos de Queen ni de terceros).
+- **Título y descripción para Google:** `seo_titulo` y `seo_descripcion` en el front matter de cada página (140–160 caracteres).
 - **Nuevo texto fijo de interfaz:** añadir la clave en `i18n/es.yaml` y `i18n/en.yaml` y usar `{{ i18n "clave" }}`.
 
 ## Imágenes y rendimiento

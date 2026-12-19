@@ -5,6 +5,9 @@ slug: "more-than-a-tribute"
 layout: tributo
 weight: 2
 resumen: "Original keys, live piano and period costumes."
+# Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
+seo_titulo: "Queen tribute in the original keys with live piano · Bulsara"
+seo_descripcion: "Bulsara plays Queen in the original keys, with live piano, a Red Special guitar replica and costumes from the Magic Tour, Live Aid and Hot Space eras."
 color: naranja
 foto: "galeria/24-alianza-dsc04964.jpg"
 titulo_grande: "Much more than a tribute"

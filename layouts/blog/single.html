@@ -1,0 +1,17 @@
+{{ define "main" }}
+{{ partial "titulo-pagina.html" . }}
+<article class="seccion seccion--papel">
+  <div class="contenedor articulo">
+    {{ with .Params.resumen }}<p class="articulo__entradilla">{{ . }}</p>{{ end }}
+    {{ .Content }}
+    <p class="articulo__volver"><a href="{{ .Parent.RelPermalink }}">← {{ i18n "volver_blog" }}</a></p>
+  </div>
+</article>
+{{/* Siguiente artículo (por "weight"); después del último, vuelve al blog */}}
+{{ $siguiente := .Parent }}{{ $encontrado := false }}{{ $hay := false }}
+{{ range .Parent.Pages.ByWeight }}{{ if and $encontrado (not $hay) }}{{ $siguiente = . }}{{ $hay = true }}{{ end }}{{ if eq .RelPermalink $.RelPermalink }}{{ $encontrado = true }}{{ end }}{{ end }}
+<a class="siguiente siguiente--{{ $siguiente.Params.color }}" href="{{ $siguiente.RelPermalink }}">
+  <span>{{ if $hay }}{{ i18n "siguiente_articulo" }}{{ else }}{{ i18n "siguiente" }}{{ end }}</span>
+  <strong>{{ $siguiente.Title }} →</strong>
+</a>
+{{ end }}

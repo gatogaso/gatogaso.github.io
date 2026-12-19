@@ -7,7 +7,7 @@
   </button>
   <nav id="navegacion" class="navegacion">
     {{ $actual := . }}
-    {{ range site.RegularPages.ByWeight }}
+    {{ range partial "paginas.html" . }}
       <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $actual.RelPermalink }} aria-current="page"{{ end }}{{ if eq .Layout "contacto" }} class="navegacion__cta"{{ end }}>{{ .Title }}</a>
     {{ end }}
     <span class="idiomas">

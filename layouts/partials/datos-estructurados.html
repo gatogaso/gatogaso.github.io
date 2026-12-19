@@ -1,0 +1,49 @@
+{{/* Datos para Google (schema.org): ficha de la banda en todas las páginas
+     y, en la portada, cada concierto futuro de data/conciertos.yaml como evento.
+     No hace falta tocar este archivo: los datos salen de hugo.toml y data/. */}}
+{{ $og := "img/og.jpg" | absURL }}
+{{ $idBanda := printf "%s#banda" site.Home.Permalink }}
+{{ $contactos := slice }}
+{{ range site.Params.telefonos }}{{ $contactos = $contactos | append (dict "@type" "ContactPoint" "telephone" .telefono "name" .nombre "contactType" (i18n "contratacion") "email" site.Params.email) }}{{ end }}
+{{ $banda := dict
+  "@type" "MusicGroup"
+  "@id" $idBanda
+  "name" site.Params.nombre
+  "alternateName" "Bulsara"
+  "url" site.Home.Permalink
+  "description" site.Params.description
+  "genre" (slice "Rock" (i18n "genero_tributo"))
+  "image" $og
+  "email" site.Params.email
+  "contactPoint" $contactos
+  "sameAs" (slice site.Params.instagram site.Params.youtube site.Params.facebook)
+}}
+{{ with resources.Get "img/logo-blanco.png" }}{{ $banda = merge $banda (dict "logo" (.Resize "600x png").Permalink) }}{{ end }}
+{{ $grafo := slice $banda }}
+{{ if .IsHome }}
+  {{ $hoy := now.Format "2006-01-02" }}
+  {{ range sort site.Data.conciertos "fecha" }}
+    {{ if ge (time.AsTime .fecha).Unix (time.AsTime $hoy).Unix }}
+      {{ $sitio := dict "@type" "Place" "name" (.lugar | default .ciudad) "address" (dict "@type" "PostalAddress" "addressLocality" .ciudad "addressCountry" (.pais | default "ES")) }}
+      {{ $evento := dict
+        "@type" "MusicEvent"
+        "name" (i18n "evento_nombre" (dict "nombre" site.Params.nombre "ciudad" .ciudad))
+        "startDate" ((time.AsTime .fecha).Format "2006-01-02")
+        "eventStatus" "https://schema.org/EventScheduled"
+        "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+        "location" $sitio
+        "performer" (dict "@id" $idBanda)
+        "image" (slice $og)
+        "url" (.entradas | default site.Home.Permalink)
+      }}
+      {{ with .entradas }}{{ $evento = merge $evento (dict "offers" (dict "@type" "Offer" "url" .)) }}{{ end }}
+      {{ $grafo = $grafo | append $evento }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and .IsPage (eq .Section "blog") }}
+  {{ $art := dict "@type" "BlogPosting" "headline" .Title "description" (.Params.seo_descripcion | default .Params.resumen) "datePublished" (.Date.Format "2006-01-02") "inLanguage" .Language.Lang "url" .Permalink "author" (dict "@id" $idBanda) "publisher" (dict "@id" $idBanda) }}
+  {{ with resources.Get (printf "fotos/%s" .Params.foto) }}{{ $art = merge $art (dict "image" (.Fill "1200x675 jpg q75 Smart").Permalink) }}{{ end }}
+  {{ $grafo = $grafo | append $art }}
+{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $grafo | jsonify | safeJS }}</script>
