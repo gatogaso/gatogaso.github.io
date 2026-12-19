@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ partial "titulo-pagina.html" . }}
+<section class="seccion seccion--papel">
+  <div class="contenedor">
+    {{ with .Params.texto }}<p class="blog__intro">{{ . }}</p>{{ end }}
+    <div class="articulos">
+      {{ range .Pages.ByWeight }}
+      <a class="tarjeta tarjeta--{{ .Params.color }}" href="{{ .RelPermalink }}">
+        <div class="tarjeta__foto duotono duotono--{{ .Params.color }}">
+          {{ with resources.Get (printf "fotos/%s" .Params.foto) }}{{ $f := .Fill "700x500 webp q70 Smart" }}<img src="{{ $f.RelPermalink }}" alt="" width="700" height="500" loading="lazy">{{ end }}
+        </div>
+        <div class="tarjeta__texto">
+          <h2>{{ .Title }}</h2>
+          <p>{{ .Params.resumen }}</p>
+          <span class="tarjeta__mas">{{ i18n "leer" }} →</span>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ partial "siguiente.html" . }}
+{{ end }}

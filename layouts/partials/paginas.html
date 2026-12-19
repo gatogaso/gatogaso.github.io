@@ -1,0 +1,5 @@
+{{/* Lista de páginas principales (menú, tarjetas de portada y "Siguiente"):
+     las secciones sueltas de content/ más la portada del blog, ordenadas por "weight". */}}
+{{ $paginas := where site.RegularPages "Section" "" }}
+{{ with site.GetPage "/blog" }}{{ $paginas = $paginas | append . }}{{ end }}
+{{ return sort $paginas "Weight" }}

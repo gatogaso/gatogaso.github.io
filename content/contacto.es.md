@@ -3,7 +3,7 @@
 title: "Contacto"
 layout: contacto
 aliases: ["/contact-us/"]   # redirige la dirección de la web antigua
-weight: 5
+weight: 6
 resumen: "Contratación para teatros, salas, festivales y eventos."
 # Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
 seo_titulo: "Contratar tributo a Queen · Contacto · Bulsara"

@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $p := .Params }}
 {{ $contacto := false }}{{ $videos := false }}
-{{ range site.RegularPages }}{{ if eq .Layout "contacto" }}{{ $contacto = . }}{{ end }}{{ if eq .Layout "videos" }}{{ $videos = . }}{{ end }}{{ end }}
+{{ range where site.RegularPages "Section" "" }}{{ if eq .Layout "contacto" }}{{ $contacto = . }}{{ end }}{{ if eq .Layout "videos" }}{{ $videos = . }}{{ end }}{{ end }}
 
 {{/* =================== PORTADA (cartel) =================== */}}
 <section class="portada" id="inicio">
@@ -33,7 +33,7 @@
     <h2 class="indice__intro">{{ $p.intro }}</h2>
     {{ with $p.intro_sub }}<p class="indice__sub">{{ . }}</p>{{ end }}
     <div class="tarjetas">
-      {{ range $i, $pag := site.RegularPages.ByWeight }}
+      {{ range $i, $pag := partial "paginas.html" . }}
       <a class="tarjeta tarjeta--{{ $pag.Params.color }}" href="{{ $pag.RelPermalink }}">
         <div class="tarjeta__foto duotono duotono--{{ $pag.Params.color }}">
           {{ with resources.Get (printf "fotos/%s" $pag.Params.foto) }}{{ $f := .Fill "700x520 webp q70 Smart" }}<img src="{{ $f.RelPermalink }}" alt="" width="700" height="520" loading="lazy">{{ end }}

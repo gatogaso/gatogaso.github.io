@@ -3,7 +3,7 @@
 title: "Contact"
 slug: "contact"
 layout: contacto
-weight: 5
+weight: 6
 resumen: "Booking for theatres, venues, festivals and events."
 # Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):
 seo_titulo: "Book a Queen tribute band · Contact · Bulsara"

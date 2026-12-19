@@ -13,3 +13,7 @@ og_locale: "en_GB"
 contratacion: "Booking"
 genero_tributo: "Queen tribute"
 evento_nombre: "{{ .nombre }} · Queen tribute in {{ .ciudad }}"
+# Blog
+leer: "Read"
+volver_blog: "Back to the blog"
+siguiente_articulo: "Next article"

@@ -2,7 +2,6 @@
 # Textos de esta página. Cambia solo lo que va entre comillas y respeta los espacios de la izquierda.
 title: "Más que un tributo"
 layout: tributo
-aliases: ["/blog/", "/blog/post-1/", "/blog/post-2/", "/blog/post-3/", "/blog/post-4/", "/blog/post-5/"]   # redirige el blog de la web antigua
 weight: 2
 resumen: "Tonalidades originales, piano en directo y vestuario de época."
 # Para Google (título de la pestaña y texto bajo el enlace en los resultados; 140–160 caracteres):

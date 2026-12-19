@@ -14,3 +14,7 @@ og_locale: "es_ES"
 contratacion: "Contratación"
 genero_tributo: "Tributo a Queen"
 evento_nombre: "{{ .nombre }} · Tributo a Queen en {{ .ciudad }}"
+# Blog
+leer: "Leer"
+volver_blog: "Volver al blog"
+siguiente_articulo: "Siguiente artículo"

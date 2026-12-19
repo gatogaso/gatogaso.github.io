@@ -41,4 +41,9 @@
     {{ end }}
   {{ end }}
 {{ end }}
+{{ if and .IsPage (eq .Section "blog") }}
+  {{ $art := dict "@type" "BlogPosting" "headline" .Title "description" (.Params.seo_descripcion | default .Params.resumen) "datePublished" (.Date.Format "2006-01-02") "inLanguage" .Language.Lang "url" .Permalink "author" (dict "@id" $idBanda) "publisher" (dict "@id" $idBanda) }}
+  {{ with resources.Get (printf "fotos/%s" .Params.foto) }}{{ $art = merge $art (dict "image" (.Fill "1200x675 jpg q75 Smart").Permalink) }}{{ end }}
+  {{ $grafo = $grafo | append $art }}
+{{ end }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $grafo | jsonify | safeJS }}</script>
