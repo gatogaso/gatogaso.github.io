@@ -40,7 +40,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
     weight = 2
     title = "Bulsara · Queen Tribute Band from Spain · The Queen Experience"
     [languages.en.params]
-      description = "Bulsara – The Queen Experience. Queen tribute show from Barcelona, touring Spain and Europe: original keys, live piano and the look of the legendary concerts. Booking for theatres, venues, festivals and events."
+      description = "Bulsara – The Queen Experience. Queen tribute show from Barcelona, available across Spain and Europe: original keys, live piano and the look of the legendary concerts. Booking for theatres, venues, festivals and events."
 
 [imaging]
   quality = 80
