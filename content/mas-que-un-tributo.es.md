@@ -25,6 +25,17 @@ puntos:
     texto: "Magic Tour, Live Aid y Hot Space, cuidados al detalle."
 repertorio_titulo: "Repertorio"
 repertorio_intro: "Los grandes éxitos de Queen, de principio a fin del concierto, con solos de batería y guitarra incluidos. El repertorio puede variar según el evento."
+# Temas destacados (siempre visibles)
+repertorio_ver_todo: "Conoce todo el repertorio"
+repertorio_destacados:
+  - "Bohemian Rhapsody"
+  - "Don't Stop Me Now"
+  - "Somebody to Love"
+  - "Under Pressure"
+  - "Radio Ga Ga"
+  - "The Show Must Go On"
+  - "We Will Rock You"
+  - "We Are the Champions"
 # Una canción por línea, en el orden del concierto
 repertorio:
   - "Tie Your Mother Down"

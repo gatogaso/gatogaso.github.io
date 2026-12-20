@@ -26,6 +26,17 @@ puntos:
     texto: "Magic Tour, Live Aid and Hot Space, down to the last detail."
 repertorio_titulo: "Setlist"
 repertorio_intro: "Queen's greatest hits from start to finish, including drum and guitar solos. The setlist may vary depending on the event."
+# Temas destacados (siempre visibles)
+repertorio_ver_todo: "See the full setlist"
+repertorio_destacados:
+  - "Bohemian Rhapsody"
+  - "Don't Stop Me Now"
+  - "Somebody to Love"
+  - "Under Pressure"
+  - "Radio Ga Ga"
+  - "The Show Must Go On"
+  - "We Will Rock You"
+  - "We Are the Champions"
 # Una canción por línea, en el orden del concierto
 repertorio:
   - "Tie Your Mother Down"

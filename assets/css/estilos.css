@@ -159,6 +159,17 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .repertorio__lista { margin: 0; padding: 0 0 0 1.8rem; columns: 3 14rem; column-gap: 2.5rem; font-weight: 600; }
 .repertorio__lista li { break-inside: avoid; padding: .18rem 0; }
 .repertorio__lista li::marker { color: var(--naranja); font-family: var(--titulos); }
+.repertorio__destacados { list-style: none; margin: 0 0 1.4rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem .6rem; }
+.repertorio__destacados li { font-family: var(--titulos); text-transform: uppercase; letter-spacing: .02em; font-size: clamp(1rem, 2.2vw, 1.3rem); padding: .35em .7em; border: 2px solid var(--amarillo); color: var(--crema); }
+.repertorio__destacados li:nth-child(4n+2) { border-color: var(--naranja); }
+.repertorio__destacados li:nth-child(4n+3) { border-color: var(--azul); }
+.repertorio__destacados li:nth-child(4n+4) { border-color: var(--verde); }
+.repertorio__todo summary { display: inline-flex; align-items: center; gap: .5em; min-height: 44px; padding: .4em 1em; background: var(--amarillo); color: var(--negro); font-family: var(--titulos); text-transform: uppercase; letter-spacing: .03em; cursor: pointer; list-style: none; }
+.repertorio__todo summary::-webkit-details-marker { display: none; }
+.repertorio__todo summary::after { content: "+"; font-size: 1.3em; line-height: 1; }
+.repertorio__todo[open] summary::after { content: "−"; }
+.repertorio__todo summary:focus-visible { outline: 3px solid var(--crema); outline-offset: 3px; }
+.repertorio__todo[open] .repertorio__lista { margin-top: 1.2rem; }
 
 .recorte { background: var(--negro); padding: 4rem 0 3rem; text-align: center; }
 .recorte > img { width: min(1100px, 94vw); height: auto; margin: 0 auto; }
