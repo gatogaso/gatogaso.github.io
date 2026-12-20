@@ -8,6 +8,17 @@
     <ol class="puntos">
       {{ range $p.puntos }}<li><h3>{{ .titulo }}</h3><p>{{ .texto }}</p></li>{{ end }}
     </ol>
+    {{ with $p.repertorio }}
+    <div class="repertorio">
+      <h3 class="repertorio__titulo">{{ $p.repertorio_titulo }}</h3>
+      {{ with $p.repertorio_intro }}<p class="repertorio__intro">{{ . }}</p>{{ end }}
+      {{ with $p.repertorio_destacados }}<ul class="repertorio__destacados">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+      <details class="repertorio__todo">
+        <summary>{{ $p.repertorio_ver_todo }}</summary>
+        <ol class="repertorio__lista">{{ range . }}<li>{{ . }}</li>{{ end }}</ol>
+      </details>
+    </div>
+    {{ end }}
   </div>
 </section>
 <section class="recorte">
