@@ -23,7 +23,7 @@
 {{ if .IsHome }}
   {{ $hoy := now.Format "2006-01-02" }}
   {{ range sort site.Data.conciertos "fecha" }}
-    {{ if ge (time.AsTime .fecha).Unix (time.AsTime $hoy).Unix }}
+    {{ if and (not .privado) (ge (time.AsTime .fecha).Unix (time.AsTime $hoy).Unix) }}
       {{ $sitio := dict "@type" "Place" "name" (.lugar | default .ciudad) "address" (dict "@type" "PostalAddress" "addressLocality" .ciudad "addressCountry" (.pais | default "ES")) }}
       {{ $evento := dict
         "@type" "MusicEvent"
@@ -35,8 +35,11 @@
         "performer" (dict "@id" $idBanda)
         "image" (slice $og)
         "url" (.entradas | default site.Home.Permalink)
+        "endDate" ((time.AsTime .fecha).Format "2006-01-02")
+        "description" (i18n "evento_descripcion" (dict "nombre" site.Params.nombre "ciudad" .ciudad "lugar" (.lugar | default .ciudad)))
+        "organizer" (dict "@type" "MusicGroup" "name" site.Params.nombre "url" site.Home.Permalink)
       }}
-      {{ with .entradas }}{{ $evento = merge $evento (dict "offers" (dict "@type" "Offer" "url" .)) }}{{ end }}
+      {{ with .entradas }}{{ $evento = merge $evento (dict "offers" (dict "@type" "Offer" "url" . "priceCurrency" (site.Params.moneda | default "EUR") "availability" "https://schema.org/InStock")) }}{{ end }}
       {{ $grafo = $grafo | append $evento }}
     {{ end }}
   {{ end }}
