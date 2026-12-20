@@ -5,6 +5,7 @@
 #  Los conciertos ya pasados se ocultan solos.
 #  "entradas" e "instagram" son opcionales: si no hay enlace, déjalo vacío: ""
 #  (Copia los enlaces sin la parte de "?utm_..." del final)
+#  "privado: true" = evento privado: sale en la web pero no se anuncia a Google como concierto.
 #  "pais" es opcional: código de 2 letras (ES, PT, FR, AR…). Si no se pone, se entiende España.
 # =====================================================================
 
@@ -31,12 +32,14 @@
   lugar: ""
   entradas: ""
   instagram: ""
+  privado: true
 
 - fecha: "2027-03-06"
   ciudad: "Solsona"
   lugar: ""
   entradas: ""
   instagram: ""
+  privado: true
 
 - fecha: "2027-03-12"
   ciudad: "Terrassa"
