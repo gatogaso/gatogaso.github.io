@@ -152,6 +152,14 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-i
 .puntos h3 { color: var(--amarillo); margin-bottom: .15em; }
 .puntos p { margin: 0; font-size: .93rem; }
 
+/* Repertorio: lista de canciones en columnas */
+.repertorio { grid-column: 1 / -1; background: var(--negro); color: var(--crema); padding: 2rem 2rem 1.6rem; margin-top: 1rem; }
+.repertorio__titulo { color: var(--amarillo); font-size: clamp(1.8rem, 4vw, 2.8rem); margin: 0 0 .3em; }
+.repertorio__intro { margin: 0 0 1.2rem; font-size: .95rem; max-width: 60ch; }
+.repertorio__lista { margin: 0; padding: 0 0 0 1.8rem; columns: 3 14rem; column-gap: 2.5rem; font-weight: 600; }
+.repertorio__lista li { break-inside: avoid; padding: .18rem 0; }
+.repertorio__lista li::marker { color: var(--naranja); font-family: var(--titulos); }
+
 .recorte { background: var(--negro); padding: 4rem 0 3rem; text-align: center; }
 .recorte > img { width: min(1100px, 94vw); height: auto; margin: 0 auto; }
 .escenarios h3 { color: var(--crema); letter-spacing: .15em; font-size: 1.1rem; margin: 2.5rem 0 .8rem; }
