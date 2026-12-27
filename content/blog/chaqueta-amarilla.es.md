@@ -7,7 +7,7 @@ resumen: "La historia de la prenda más recordada de la gira de 1986: quién la 
 seo_titulo: "La chaqueta amarilla del Magic Tour de 1986 · Blog de Bulsara"
 seo_descripcion: "La chaqueta amarilla del Magic Tour de Queen (1986): diseñada por Diana Moseley, inspirada en la ópera española y subastada en Bonhams en 2004."
 color: amarillo
-foto: "galeria/02-directo-escenario-amarillo.jpg"
+foto: "galeria/09-directo-morado.jpg"
 ---
 La famosa chaqueta amarilla que llevó **Freddie Mercury** durante el **Magic Tour** de 1986 es una de las prendas más recordadas de la historia de la música y una de las imágenes del cantante más presentes en la memoria colectiva.
 
