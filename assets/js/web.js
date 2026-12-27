@@ -45,3 +45,9 @@ if (visor) {
 // Si el sistema pide reducir el movimiento, el vídeo de fondo de la portada se queda quieto
 const fondo = document.querySelector('.portada__video video');
 if (fondo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { fondo.removeAttribute('autoplay'); fondo.pause(); }
+
+// Vídeo de fondo de "Después de cada show": solo se carga y se mueve cuando está a la vista
+const saludo = document.querySelector('.saludo__video video');
+if (saludo && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  new IntersectionObserver(([e]) => { if (e.isIntersecting) saludo.play().catch(() => {}); else saludo.pause(); }).observe(saludo);
+}
