@@ -10,7 +10,7 @@ seo_titulo: "Fotos del tributo a Queen en directo · Bulsara"
 seo_descripcion: "Fotos de Bulsara – The Queen Experience en directo en teatros, salas y fiestas mayores. El tributo a Queen más alabado por sus fans."
 color: amarillo
 collage_titulo: "Después de cada show"
-collage_texto: "La foto con el público al terminar: teatros, salas y fiestas de pueblo."
+collage_texto: "Nosotros y el público: teatros, salas y fiestas de pueblo."
 foto: "galeria/06-alianza-dsc05056.jpg"
 # Las fotos se añaden subiendo archivos a la carpeta assets/fotos/galeria/
 ---

@@ -11,16 +11,27 @@
         </a>
       {{ end }}
     </div>
-    {{ with resources.Get "fotos/collage/despues-del-show.jpg" }}
-      {{ $cp := .Resize "800x webp q75" }}{{ $c := .Resize "1400x webp q78" }}{{ $cg := .Resize "2000x webp q80" }}
-      <figure class="collage">
-        {{ with $.Params.collage_titulo }}<h2 class="collage__titulo">{{ . }}</h2>{{ end }}
-        <a href="{{ $cg.RelPermalink }}" class="collage__foto galeria__foto"><img src="{{ $c.RelPermalink }}" srcset="{{ $cp.RelPermalink }} 800w, {{ $c.RelPermalink }} 1400w" sizes="(max-width: 900px) 100vw, 1200px" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ $.Params.collage_titulo | default (i18n "alt_publico") }}" loading="lazy"></a>
-        {{ with $.Params.collage_texto }}<figcaption>{{ . }}</figcaption>{{ end }}
-      </figure>
-    {{ end }}
   </div>
 </section>
+{{ with resources.Get "fotos/collage/despues-del-show.webp" }}
+  {{ $cp := .Resize "800x webp q75" }}{{ $c := .Resize "1400x webp q78" }}{{ $cg := .Resize "2000x webp q80" }}
+<section class="saludo">
+  {{/* Vídeo de fondo sin sonido: se carga y se reproduce al llegar a la sección (assets/js/web.js) */}}
+  <div class="saludo__video" aria-hidden="true">
+    <video muted loop playsinline preload="none" poster="{{ "video/saludo.jpg" | relURL }}">
+      <source src="{{ "video/saludo-movil.mp4" | relURL }}" type="video/mp4" media="(max-width: 700px)">
+      <source src="{{ "video/saludo.mp4" | relURL }}" type="video/mp4">
+    </video>
+  </div>
+  <div class="contenedor saludo__contenido">
+    {{ with $.Params.collage_titulo }}<h2 class="collage__titulo">{{ . }}</h2>{{ end }}
+    <figure class="collage">
+      <a href="{{ $cg.RelPermalink }}" class="collage__foto galeria__foto"><img src="{{ $c.RelPermalink }}" srcset="{{ $cp.RelPermalink }} 800w, {{ $c.RelPermalink }} 1400w" sizes="(max-width: 1100px) 100vw, 1000px" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ $.Params.collage_titulo | default (i18n "alt_publico") }}" loading="lazy"></a>
+      {{ with $.Params.collage_texto }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+  </div>
+</section>
+{{ end }}
 <div class="visor" hidden><button class="visor__cerrar" aria-label="{{ i18n "cerrar" }}">×</button><img alt=""></div>
 {{ partial "siguiente.html" . }}
 {{ end }}

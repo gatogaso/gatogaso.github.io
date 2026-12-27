@@ -105,6 +105,8 @@ static/                   fonts/, img/ (favicon, og.jpg, silueta, texturas), vid
   - Escritorio: `static/video/portada.mp4` (1280×720).
   - Móvil (≤700 px): `portada-movil.mp4`, vertical 432×768 y ligero.
   - Si se cambia uno, regenerar también el otro y sus `.jpg` de póster.
+- **Vídeo de "Después de cada show" (Fotos):** `static/video/saludo.mp4` (1280×720) y `saludo-movil.mp4` (640×640, ≤700 px), con sus `.jpg`. Sin sonido.
+- **Fotos de grupo:** solo los cuatro titulares (Gastón, Nicolás, Agustín y Francesc).
 - **Comprobar siempre en móvil (390 px):** que no haya scroll horizontal, que el menú se abra y cierre, que la fila de fechas se lea, y que los toques del menú tengan al menos unos 44 px.
 
 ## Publicación

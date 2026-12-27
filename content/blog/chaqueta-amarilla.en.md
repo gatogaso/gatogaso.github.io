@@ -7,7 +7,7 @@ resumen: "The story of the most memorable outfit of the 1986 tour: who designed 
 seo_titulo: "The yellow jacket of the 1986 Magic Tour · Bulsara blog"
 seo_descripcion: "Queen's yellow Magic Tour jacket (1986): designed by Diana Moseley, inspired by Spanish opera costumes and auctioned at Bonhams in 2004."
 color: amarillo
-foto: "galeria/02-directo-escenario-amarillo.jpg"
+foto: "galeria/09-directo-morado.jpg"
 ---
 The famous yellow jacket **Freddie Mercury** wore on the 1986 **Magic Tour** is one of the most memorable garments in music history, and one of the images of the singer most firmly fixed in our collective memory.
 
